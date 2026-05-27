@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Turístico - Rio de Janeiro</title>
+    <link rel="icon" type="image/png" href="https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5f?w=32&h=32&fit=crop">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span>Rio</span>Explora
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#pontos-turisticos">Pontos Turísticos</a></li>
+                <li><a href="#gastronomia">Gastronomia</a></li>
+                <li><a href="#cultura">Cultura & Eventos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Descubra o Rio de Janeiro</h1>
+            <p>A Cidade Maravilhosa te espera com praias deslumbrantes, cultura vibrante e momentos inesquecíveis.</p>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <section id="pontos-turisticos" class="section-padding">
+            <h2 class="section-title">Pontos Turísticos</h2>
+            <div class="grid-cards">
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=500" alt="Cristo Redentor">
+                    <div class="card-body">
+                        <h3>Cristo Redentor</h3>
+                        <p>Uma das sete maravilhas do mundo moderno, de braços abertos sobre o Morro do Corcovado.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=500" alt="Praia de Copacabana">
+                    <div class="card-body">
+                        <h3>Praia de Copacabana</h3>
+                        <p>A praia mais famosa do mundo, com seu calçadão de ondas em pedras portuguesas.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1598901861537-885ca6eb63aa?w=500" alt="Pão de Açúcar">
+                    <div class="card-body">
+                        <h3>Pão de Açúcar</h3>
+                        <p>Um passeio de bondinho imperdível com uma das vistas mais panorâmicas da cidade.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <section id="gastronomia" class="section-padding flex-section">
+            <div class="flex-item">
+                <h2 class="section-title">Gastronomia Carioca</h2>
+                <p>A culinária do Rio é uma mistura de tradições. Não saia da cidade sem experimentar os clássicos locais que agradam a todos os paladares.</p>
+                <br>
+                <ul class="styled-list">
+                    <li><strong>Feijoada Completa:</strong> Tradicional aos sábados.</li>
+                    <li><strong>Biscoito Globo e Mate:</strong> O clássico sagrado das praias.</li>
+                    <li><strong>Bolinho de Bacalhau:</strong> Perfeito nos botecos da Lapa.</li>
+                </ul>
+            </div>
+            <div class="flex-item box-curiosidades">
+                <h3>Curiosidades Rápidas</h3>
+                <ol class="ordered-list">
+                    <li>O Rio já foi a capital de Portugal (a única fora da Europa).</li>
+                    <li>A floresta da Tijuca é uma das maiores florestas urbanas do mundo.</li>
+                    <li>O céu azul do Rio é considerado um dos mais azuis do planeta devido a condições atmosféricas únicas.</li>
+                </ol>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <section id="cultura" class="section-padding">
+            <h2 class="section-title">Calendário de Eventos & Cultura</h2>
+            <p class="subtitle">Planeje sua viagem de acordo com as principais festividades da cidade:</p>
+            
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Evento</th>
+                            <th>Época do Ano</th>
+                            <th>O que esperar</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Carnaval</td>
+                            <td>Fevereiro / Março</td>
+                            <td>Desfiles na Sapucaí e centenas de blocos de rua gratuitos.</td>
+                        </tr>
+                        <tr>
+                            <td>Festa de São João</td>
+                            <td>Junho / Julho</td>
+                            <td>Arraiás tradicionais com comidas típicas e danças de quadrilha.</td>
+                        </tr>
+                        <tr>
+                            <td>Réveillon</td>
+                            <td>Dezembro (Dia 31)</td>
+                            <td>Queima de fogos histórica na Praia de Copacabana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <section id="contato" class="section-padding contact-section">
+            <h2 class="section-title">Fale Conosco / Agende um Guia</h2>
+            <p class="subtitle">Dúvidas sobre roteiros? Entre em contato preenchendo o formulário abaixo.</p>
+
+            <form action="#" method="POST" class="styled-form">
+                <div class="form-group">
+                    <label prejudices for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="seu-email@exemplo.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="interesse">Principal Interesse:</label>
+                    <select id="interesse" name="interesse">
+                        <option value="praias">Apenas Praias</option>
+                        <option value="historico">Roteiro Histórico e Cultural</option>
+                        <option value="natureza">Ecoturismo e Trilhas</option>
+                        <option value="completo">Combo Completo</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensagem">Mensagem ou Dúvida:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte-nos como podemos ajudar na sua viagem..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Enviar Mensagem</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>2026 RioExplora - Guia Turístico Virtual. Desenvolvido para fins educacionais.</p>
+    </footer>
+
+</body>
+</html>
